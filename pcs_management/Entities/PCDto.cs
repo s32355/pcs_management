@@ -1,6 +1,6 @@
 namespace pcs_management.Entities;
 
-public class PCs
+public class PCDto
 {
     public int Id { get; set; }
     public string Name { get; set; } = string.Empty;
@@ -8,6 +8,4 @@ public class PCs
     public int Warranty { get; set; }
     public DateTime CreatedAt { get; set; }
     public int Stock { get; set; }
-
-    public ICollection<PCComponents> Components { get; set; } = [];
 }
